@@ -11,9 +11,9 @@ expresión en un árbol de expresiones binarias y luego evaluando el árbol de e
 
 ## Descripción de las estructuras de datos desarrolladas.
 
-* Arrays:
+* Arrays: arrays o listas para mantener el orden de datos y facilitar la lectura de los mismo
 
-* Binary tree:
+* Binary tree: 
 
 * 
 
