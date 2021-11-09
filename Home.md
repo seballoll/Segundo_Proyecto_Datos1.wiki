@@ -29,3 +29,5 @@ expresión en un árbol de expresiones binarias y luego evaluando el árbol de e
 
 1. Grandes problemas con la comunicacion de la aplicacion web y el servlet, mayormente por el ide que no posee framework para JVM lo que vuelve mas complicado el desarrollo de una web app
 
+2. Problemas para almacenar el documento en el csv.
+
